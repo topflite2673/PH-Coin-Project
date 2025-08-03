@@ -1,0 +1,104 @@
+# 📌 PH Coin Project
+
+## 📁 Project Structure
+
+```
+ph-coin/
+├── README.md
+├── whitepaper/
+│   └── whitepaper.md
+├── contracts/
+│   └── PHCoin.sol
+├── frontend/
+│   └── index.html
+├── docs/
+│   └── pitch-deck.pdf
+└── scripts/
+    └── deploy.js
+```
+
+## 📄 README.md (Initial Draft)
+
+```markdown
+# PH Coin
+
+**A decentralized digital currency for every Filipino.**
+
+## 🌟 Vision
+Empowering Filipinos with accessible, secure, and transparent digital finance through blockchain technology.
+
+## 📦 Features
+- Micro-investment support
+- ERC/BEP-compatible token
+- Secure smart contracts
+- Governance and community-driven development
+
+## 🛠️ Stack
+- Solidity (Smart Contracts)
+- React or Vanilla JS (Frontend)
+- Hardhat or Truffle (Development Framework)
+- IPFS / Firebase / GitHub Pages (Hosting)
+
+## 📄 Docs
+- [Whitepaper](./whitepaper/whitepaper.md)
+- [Smart Contract](./contracts/PHCoin.sol)
+- [Pitch Deck](./docs/pitch-deck.pdf)
+
+## 📬 Contact
+Created by and for Filipinos 🇵🇭
+
+---
+> "Gawa ng Pinoy, para sa Pinoy."
+```
+
+## 📜 Whitepaper.md (Outline Only)
+
+```markdown
+# PH Coin Whitepaper
+
+## 1. Introduction
+- The problem of financial exclusion in the Philippines
+- Why digital currency matters
+
+## 2. Vision & Mission
+- Vision: A decentralized financial tool for Filipinos
+- Mission: Enable low-barrier investing and micro-ownership
+
+## 3. Token Overview
+- Token Name: PH Coin (PHC)
+- Type: ERC-20 / BEP-20
+- Supply: Fixed or Mintable
+
+## 4. Use Cases
+- Micro-investments
+- Remittances
+- Savings with yield
+
+## 5. Technology Stack
+- Smart Contracts (Solidity)
+- Web App (React/Firebase)
+- IPFS or decentralized storage
+
+## 6. Tokenomics
+- Distribution plan
+- Governance model
+- Burn & reserve policy
+
+## 7. Legal & Compliance
+- Philippines and global crypto context
+- Initial research on legal options
+
+## 8. Roadmap
+- Q3 2025: Concept, team formation
+- Q4 2025: MVP & smart contract
+- 2026: Beta launch, public audit, expansion
+
+## 9. Conclusion
+- Call to action
+- Open to partnerships
+
+---
+> "Para sa Bayan, Para sa Bawat Pilipino."
+```
+
+Let me know if you want help writing the full whitepaper or smart contract next!
